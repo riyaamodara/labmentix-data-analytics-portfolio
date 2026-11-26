@@ -1,0 +1,11 @@
+Suggested title: E-commerce Sales & Revenue Analytics Dashboard
+
+Suggested description:
+Developed an end-to-end sales analytics project using Python (Pandas, NumPy, Matplotlib, Seaborn), SQL and Excel. Cleaned and analysed 5,000 order records; examined revenue, profit, monthly trends, category and product performance, regions, sales channels, repeat customers, discounts and payment methods; wrote SQL queries for business questions; and built an Excel KPI dashboard.
+
+Before submitting:
+1. Run every notebook cell and verify the outputs.
+2. Open the Excel dashboard and check its charts.
+3. Fill report findings using actual outputs.
+4. Disclose that the supplied dataset is synthetic practice data.
+5. Do not claim that a Power BI PBIX file is included; the dashboard is Excel-based.
