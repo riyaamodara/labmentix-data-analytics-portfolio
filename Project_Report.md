@@ -1,6 +1,6 @@
 # E-commerce Sales & Revenue Analytics — Project Report
 
-**Candidate:** [Your name]  
+**Candidate:** Riya Amodara  
 **Role:** Data Analytics Intern  
 **Tools:** Python, Pandas, NumPy, Matplotlib, Seaborn, SQL, Excel
 
